@@ -13,6 +13,7 @@ website:
         text: Workshops and training
       - href: contact.qmd
         text: Contact
+    right:
       - href: https://janhove.github.io
         text: Personal homepage and blog
         icon: box-arrow-up-right
