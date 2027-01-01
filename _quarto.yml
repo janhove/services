@@ -6,11 +6,11 @@ website:
   navbar:
     left:
       - href: assessment.qmd
-        text: Independent research assessment
+        text: Research assessment
       - href: support.qmd
-        text: Methods and stats support
+        text: Support
       - href: training.qmd
-        text: Workshops and training
+        text: Training
       - href: contact.qmd
         text: Contact
     right:
