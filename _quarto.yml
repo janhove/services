@@ -1,0 +1,28 @@
+project:
+  type: website
+
+website:
+  title: "Jan Vanhove | Research services"
+  navbar:
+    left:
+      - href: assessment.qmd
+        text: Independent research assessment
+      - href: support.qmd
+        text: Methods and stats support
+      - href: training.qmd
+        text: Workshops and training
+      - href: contact.qmd
+        text: Contact
+      - href: https://janhove.github.io
+        text: Personal homepage and blog
+        icon: box-arrow-up-right
+
+format:
+  html:
+    theme: 
+      - yeti
+      - custom.scss
+    css: styles.css
+    toc: true
+
+editor: source

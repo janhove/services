@@ -1,0 +1,22 @@
+---
+title: "About and contact"
+format: html
+---
+
+## Qualifications
+
+* PhD in language research (2014)
+* BSc in Computer Science with a minor in mathematics (2024)
+* MSc in Statistics and Data Science (2026)
+
+## Experience
+
+* Quantitative empirical research and data analysis since 2010
+* University teaching on language research, research methods, and data analysis since 2012
+
+## Contact
+
+Email me at [janvanhove\@gmail.com](mailto:janvanhove@gmail.com).
+My personal homepage and blog is at [janhove.github.io](https://janhove.github.io).
+
+I'm based in Bern, Switzerland, but I'm also available for remote work.

@@ -1,0 +1,31 @@
+---
+title: "Independent research assessment"
+format: html
+---
+
+Organisations and research teams that want to know whether a research report
+(be it internally or externally produced) passes muster can commission an 
+independent, in-depth assessment.
+For such an assessment, I comb through the research report and
+related resources such as computer code, data repositories, and research instruments.
+In doing so, I'm guided by the following questions:
+
+* Are the research questions formulated precisely enough to be meaningful?
+* Do the research methods suit the research questions?
+* Are the numbers reported at all plausible or do they hint at errors, clerical or otherwise?
+* If the underlying data and possibly computer scripts are available, can the reported results be reproduced?
+* Were the data analysed suitably? If not, what could the outcome of a more justifiable analysis look like?
+* Is any crucial information missing from the report or mentioned only ambiguously?
+* Do the conclusions follow from the research design and the results? Do they address the research questions?
+
+The outcome of such an assessment is a report with numbered comments.
+If reanalyses are included in the brief, their commented output as well
+as computer code to reproduce them is provided, too.
+
+For an example of the kind of scrutiny I provide, see my blog post
+[_Does multilingualism really protect against accelerated ageing? Some critical comments_](https://janhove.github.io/posts/2025-12-15-multilingualism-accelerated-ageing/).
+
+If you're interested in commissioning an assessment, get in touch via e-mail at 
+[janvanhove\@gmail.com](janvanhove@gmail.com).
+A link to the report and a brief description of what you'd like assessed are 
+sufficient for an initial enquiry.

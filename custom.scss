@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+
+$primary: #176B68;
+$link-color: #146C69;
+$body-color: #333333;
+$body-bg: #FFFFFF;
+
+/*-- scss:rules --*/
+
+.navbar {
+  background-color: #176B68 !important;
+}
+
+a:hover {
+  color: #104F4C;
+}
+
+.btn-primary {
+  background-color: #176B68;
+  border-color: #176B68;
+}
+
+.btn-primary:hover {
+  background-color: #104F4C;
+  border-color: #104F4C;
+}

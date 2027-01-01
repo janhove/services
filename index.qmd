@@ -1,0 +1,35 @@
+---
+title: "Research services"
+---
+
+I'm a Swiss-based applied linguist (PhD 2014) and statistician (MSc 2026).
+I help researchers and organisations in the social sciences and beyond
+critically assess research reports,
+design stronger studies,
+and analyse quantitative data.
+I also offer training in research methods and statistics.
+
+[\[About me and contact details\]](contact.qmd)
+
+## Services offered
+
+### Independent research assessment
+Organisations and research teams that want to know whether a research report
+(be it internally or externally produced) passes muster can commission 
+an independent, in-depth assessment.
+
+[\[More information.\]](assessment.qmd)
+
+### Methods and stats support
+I'm happy to help researchers and organisations with their research design, 
+statistical analysis, or data interpretation, 
+whether through advice or hands-on involvement.
+
+[\[More information.\]](support.qmd)
+
+### Workshops and training
+I offer one- and multi-day courses on quantitative methods and data analysis, 
+geared principally towards Master’s and Ph.D. students, though they are equally 
+suitable for postdocs or faculty.
+
+[\[More information.\]](training.qmd)
