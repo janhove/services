@@ -12,7 +12,7 @@ website:
       - href: training.qmd
         text: Training
       - href: contact.qmd
-        text: Contact
+        text: About and contact
     right:
       - href: https://janhove.github.io
         text: Personal homepage and blog
