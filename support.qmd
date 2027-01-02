@@ -13,9 +13,11 @@ I can help with:
 
 * sharpening research questions and formulating them in statistical terms;
 * designing studies that yield convincing answers to the research questions;
-* evaluating the suitability of the research instruments;
+* evaluating the suitability of the research instruments (questionnaires, tests);
 * developing analysis plans;
-* running simulation studies to aid with sample size planning and to stress-test analysis plans before the data are collected;
+* preparing project proposals;
+* running simulation studies to aid with sample size planning and 
+  to stress-test analysis plans before the data are collected;
 * organising, cleaning, and analysing your data with an eye to reproducibility;
 * visualising results;
 * and interpreting model output.
@@ -27,6 +29,6 @@ written reports, oral presentations,
 or reproducible analyses accompanied by commented code and a report.
 
 If you're interested, get in touch by e-mail 
-at [janvanhove\@gmail.com](janvanhove@gmail.com) with a brief explanation of 
+at [janvanhove\@gmail.com](mailto:janvanhove@gmail.com) with a brief explanation of 
 what you'd need help with. 
 We can arrange a short video call to discuss details.

@@ -5,9 +5,9 @@ format: html
 
 ## Qualifications
 
-* PhD in language research (2014)
-* BSc in Computer Science with a minor in mathematics (2024)
-* MSc in Statistics and Data Science (2026)
+* PhD in language research (University of Fribourg, 2014)
+* BSc in Computer Science with a minor in mathematics (University of Bern, 2024)
+* MSc in Statistics and Data Science (University of Bern, 2026)
 
 ## Experience
 
